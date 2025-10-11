@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Me - Fidan Nazarova</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h1 class="nav-logo">Fidan Nazarova</h1>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="schedule.html" class="nav-link">Weekly Schedule</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact Me</a></li>
+        <li><a href="questionnaire.html" class="nav-link">Questionnaire</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <section class="contact-section grid-layout">
+      <h2>Contact Me</h2>
+      <hr class="styled-hr">
+      
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <span>fidan.nazarova@ada.edu.az</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <span>+994 XX XXX XX XX</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🏢</span>
+            <span>ADA University, Baku</span>
+          </div>
+        </div>
+        
+        <form class="contact-form" action="https://formspree.io/f/xgvnvkyy" method="POST">
+          <div class="form-grid">
+            <!-- Text inputs -->
+            <div class="form-group">
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="Name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="Email" required>
+            </div>
+
+            <!-- Dropdown -->
+            <div class="form-group full-width">
+              <label for="topic">Topic:</label>
+              <select id="topic" name="Topic">
+                <option value="general">General Inquiry</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <!-- Radio buttons -->
+            <div class="form-group full-width">
+              <label>Preferred Contact Method:</label>
+              <div class="radio-group">
+                <input type="radio" id="contact-email" name="ContactMethod" value="Email" checked>
+                <label for="contact-email">Email</label>
+                <input type="radio" id="contact-phone" name="ContactMethod" value="Phone">
+                <label for="contact-phone">Phone</label>
+              </div>
+            </div>
+
+            <!-- Checkboxes -->
+            <div class="form-group full-width">
+              <label>Services Interested In:</label>
+              <div class="checkbox-group">
+                <input type="checkbox" name="Service" value="Tutoring" id="tutoring">
+                <label for="tutoring">Tutoring</label>
+                <input type="checkbox" name="Service" value="Web Development" id="webdev">
+                <label for="webdev">Web Development</label>
+                <input type="checkbox" name="Service" value="Consulting" id="consulting">
+                <label for="consulting">Consulting</label>
+              </div>
+            </div>
+
+            <!-- Textarea -->
+            <div class="form-group full-width">
+              <label for="message">Message:</label>
+              <textarea id="message" name="Message" rows="5" required></textarea>
+            </div>
+
+            <!-- Submit -->
+            <div class="form-group full-width">
+              <button type="submit">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+      
+      <div class="back-link">
+        <a href="index.html">← Back to Home</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

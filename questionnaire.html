@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Questionnaire - Fidan Nazarova</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h1 class="nav-logo">Fidan Nazarova</h1>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="schedule.html" class="nav-link">Weekly Schedule</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Me</a></li>
+        <li><a href="questionnaire.html" class="nav-link active">Questionnaire</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <section class="questionnaire-section float-layout">
+      <header class="questionnaire-header">
+        <h1>Feedback Questionnaire</h1>
+        <p class="subtitle">We value your feedback!</p>
+      </header>
+      
+      <hr class="styled-hr">
+
+      <div class="questionnaire-content">
+        <aside class="sidebar">
+          <h3>Quick Info</h3>
+          <p>Your feedback helps me improve my website and services. Thank you for taking the time to share your thoughts!</p>
+          <div class="info-box">
+            <h4>Why Your Feedback Matters:</h4>
+            <ul>
+              <li>Improve user experience</li>
+              <li>Identify areas for improvement</li>
+              <li>Understand visitor needs</li>
+              <li>Enhance content quality</li>
+            </ul>
+          </div>
+        </aside>
+
+        <main class="main-content">
+          <form action="https://formspree.io/f/xgvnvkyy" method="POST">
+            <div class="form-section">
+              <label>Did you find this website useful?</label>
+              <div class="radio-group">
+                <input type="radio" id="useful-yes" name="Useful" value="Yes">
+                <label for="useful-yes">Yes</label>
+                <input type="radio" id="useful-no" name="Useful" value="No">
+                <label for="useful-no">No</label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <label>Which sections did you like? (Select all that apply)</label>
+              <div class="checkbox-grid">
+                <input type="checkbox" name="LikedSections" value="Education" id="education">
+                <label for="education">Education</label>
+                <input type="checkbox" name="LikedSections" value="Schedule" id="schedule">
+                <label for="schedule">Weekly Schedule</label>
+                <input type="checkbox" name="LikedSections" value="Contact" id="contact">
+                <label for="contact">Contact</label>
+                <input type="checkbox" name="LikedSections" value="Questionnaire" id="questionnaire">
+                <label for="questionnaire">Questionnaire</label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <label for="rating">How would you rate this website? (1 = Poor, 5 = Excellent)</label>
+              <div class="rating-container">
+                <input type="range" id="rating" name="Rating" min="1" max="5" value="3">
+                <div class="rating-labels">
+                  <span>1</span>
+                  <span>2</span>
+                  <span>3</span>
+                  <span>4</span>
+                  <span>5</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <label>How often do you visit personal websites?</label>
+              <select name="Frequency">
+                <option value="Daily">Daily</option>
+                <option value="Weekly">Weekly</option>
+                <option value="Monthly">Monthly</option>
+                <option value="Rarely">Rarely</option>
+              </select>
+            </div>
+
+            <div class="form-section">
+              <label for="suggestions">Any suggestions for improvement?</label>
+              <textarea id="suggestions" name="Suggestions" rows="5" placeholder="Share your thoughts and suggestions here..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Feedback</button>
+          </form>
+        </main>
+      </div>
+      
+      <div class="back-link">
+        <a href="index.html">← Back to Home</a>
+      </div>
+
+      <footer class="questionnaire-footer">
+        <p>&copy; 2025 Fidan Nazarova. All rights reserved.</p>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>
